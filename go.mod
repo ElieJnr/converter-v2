@@ -1,6 +1,6 @@
 module github.com/evrone/go-clean-template
 
-go 1.19
+go 1.21
 
 require (
 	github.com/Conight/go-googletrans v0.0.0-20200929083318-176776d061cb
@@ -12,7 +12,7 @@ require (
 	github.com/google/wire v0.5.0
 	github.com/ilyakaznacheev/cleanenv v1.2.6
 	github.com/jackc/pgx/v4 v4.14.1
-	github.com/lib/pq v1.10.9
+	github.com/lib/pq v1.12.3
 	github.com/mattes/migrate v3.0.1+incompatible
 	github.com/prometheus/client_golang v1.11.1
 	github.com/rs/zerolog v1.26.1
